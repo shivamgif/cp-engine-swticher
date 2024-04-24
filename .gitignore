@@ -1,0 +1,4 @@
+node_modules/
+backends/sherlock
+test_data
+comp.log
