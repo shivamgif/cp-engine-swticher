@@ -20,7 +20,7 @@ def get_files_in_folder(folder_path):
 
 def run_sherlock(folder_path):
     subprocess.run(
-        [os.path.join(os.getcwd(), "backends", "sherlock", "sherlock")]
+        [os.path.join(os.getcwd(), "helpers", "sherlock")]
         + [folder_path]
     )
 

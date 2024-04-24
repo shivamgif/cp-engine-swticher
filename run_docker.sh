@@ -1,5 +1,22 @@
 #!/bin/bash
 
+
+if [ ! -d "backends/sherlock" ]; then
+    git clone https://github.com/diogocabral/sherlock.git backends/sherlock
+fi
+
+if [ ! -d "helpers" ]; then
+    mkdir helpers
+fi
+
+if [ ! -f "helpers/sherlock" ]; then
+    cd backends/sherlock
+    make
+    cp sherlock ../../helpers/sherlock
+    cd ../..
+fi
+
+
 # Get the first argument
 first_arg=$1
 
