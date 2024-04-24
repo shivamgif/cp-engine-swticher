@@ -7,13 +7,14 @@ This script builds a docker container if it isn't already built, otherwise it ru
 
 For example, to run the image with the Sherlock engine and the folder `example_project`, you can run:
 
-`./run_docker.sh -e sherlock -f example_project`
+`./run_docker.sh sherlock example_project`
 
 Please note that the Docker image is around 1GB in size due to node.js.
 
+If you want to run the project locally, you have two options, using the `./run_local.sh` script, which works like the `./run_docker.sh` script, or manually though the `main.py`.
 
 
-If you want to run the image manually, you need to have `python3` and `npm` installed.
+If you want to run the project manually, you need to have `python3` and `npm` installed.
 With `npm`, you need to install Dolos by running `npm install @dodona/dolos`.
 After that, you can run the project with:
 
