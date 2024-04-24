@@ -6,6 +6,7 @@ The project can be run using the `run_docker.sh` script.
 This script builds a docker container if it isn't already built, otherwise it runs the project. It takes two arguments, the engine to be used and the folder that contains the code to be analyzed.
 
 ! Docker image still WIP, run locally for now !
+
 For example, to run the image with the Sherlock engine and the folder `example_project`, you can run:
 
 `./run_docker.sh sherlock example_project`
